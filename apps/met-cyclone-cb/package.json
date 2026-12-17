@@ -9,10 +9,23 @@
   "dependencies": {
     "@babel/runtime": "^7.29.20",
     "@fortawesome/fontawesome-free": "^6.7.2",
+<<<<<<< HEAD
+    "bootstrap": "^5.3.8",
+    "bson": "^7.3.3",
+    "jquery": "^3.7.1",
+    "moment": "^2.31.0",
+    "mongodb": "^7.8.0",
+    "mysql2": "^3.24.6"
+=======
     "bootstrap": "^5.3.9",
     "jquery": "^3.8.0",
     "moment": "^2.31.0",
+<<<<<<< HEAD
+    "mysql2": "^3.26.0"
+>>>>>>> development
+=======
     "mysql2": "^3.27.0"
+>>>>>>> development
   },
   "devDependencies": {
     "@babel/core": "^7.29.20",
